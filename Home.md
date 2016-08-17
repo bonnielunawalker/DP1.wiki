@@ -1,10 +1,11 @@
-#### Battleships
-##### Team Details
+# ***Battleships***
 
-*Bryn Walker:* 101016859
+### Team Details
 
-*Callum Yeates:* 9898077
+Bryn Walker: 101016859
 
-*Sam Cross:* 5840422
+Callum Yeates: 9898077
 
-*Usama Saddiq:* 100863805
+Sam Cross: 5840422
+
+Usama Saddiq: 100863805
