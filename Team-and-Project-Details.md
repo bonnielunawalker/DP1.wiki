@@ -1,4 +1,4 @@
-#### Battleship
+#### Battleships
 ##### Team Members
 
 *Bryn Walker:* 101016859
