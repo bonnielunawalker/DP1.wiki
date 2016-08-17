@@ -1,4 +1,6 @@
-#### Screen 1
+#### Splash Screen
+
+This screen will show the company logo and the name of the game briefly as the game boots up.
 
 #### Main Menu
 
