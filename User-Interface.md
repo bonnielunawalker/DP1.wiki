@@ -1,6 +1,8 @@
 #### Screen 1
 
-#### Screen 2
+#### Main Menu
+
+This screen links the user to all other screens in the game. They will be able to click buttons to take them to any other screen in the game. They will be able to access options and exit the game from this screen.
 
 #### Main Game Screen
 
