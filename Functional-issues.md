@@ -4,6 +4,8 @@
 - Music doesn't play during gameplay.
 - Play button doesn't work if ship selected.
 - Change ship orientation button doesn't work.
+- Only hard AI is working.
+- Player is able to select a grid more than once.
 
 ###Working Functions
 - Sound and explosion effects work.
