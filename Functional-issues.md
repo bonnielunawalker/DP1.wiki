@@ -3,6 +3,7 @@
 - New scores aren't saved.
 - Music doesn't play during gameplay.
 - Play button doesn't work if ship selected.
+- Change ship orientation button doesn't work.
 
 ###Working Functions
 - Sound and explosion effects work.
