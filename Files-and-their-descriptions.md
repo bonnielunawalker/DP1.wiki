@@ -5,8 +5,8 @@
 
 ####src File .VB
 
-- DeploymentController, controls the players actions during the deployment phase.
-- DiscoveryController, handles the battle phase.
+- DeploymentController, controls the players actions during the deployment phase. Allowing them to position their battleships.
+- DiscoveryController, handles the input during battle phase.
 - EndingGameController, responsible for managing the interactions at the end of the game.
 - GameController, responsible for controlling the game, managing user input and displaying the current state of the game.
 - GameLogic, opens graphics window and plays SwinGame graphics/music.
@@ -18,16 +18,16 @@
 
 #####Model File .VB
 
-- AIHardPlayer, hard difficulty AI code.
-- AIMediumPlayer, medium difficulty AI code.
+- AIHardPlayer, AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+- AIMediumPlayer, The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship
 - AIOption, option for different AI difficulty.
-- AIPlayer, basic AI opponent.
+- AIPlayer, The AIPlayer is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
 - AttackResult, gives the result after a shot has been made.
 - BattleShipsGame, adds two players to the game, ensures all ships are deployed before starting the game, allows players to shoot, swaps turns between each player and check if battleships are destroyed.
 - Direction, direction a ship can be oriented.
 - ISeaGrid, defines the readonly interface of the grid, allowing each player to see and attack the oppenents grid.
 - Player, see what ships are deployed or destroyed and allows players to attack.
-- ResultOfAttack, result of an attack.
+- ResultOfAttack, result of an attack. Either hit or miss.
 - SeaGrid, the grid on which ships are deployed.
 - SeaGridAdapter, changes the sea grid view to a hit or a miss after an attack.
 - Ship, shipnames, size, number of hits taken and location.
